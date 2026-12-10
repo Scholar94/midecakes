@@ -47,6 +47,24 @@ import type {
   WebsiteSettings,
 } from '../types';
 
+const APP_BASE_PATH = '/midecakes';
+
+function getAppPath(): string {
+  const pathname = window.location.pathname || '/';
+  if (pathname === APP_BASE_PATH || pathname === `${APP_BASE_PATH}/`) {
+    return '/';
+  }
+  if (pathname.startsWith(`${APP_BASE_PATH}/`)) {
+    return pathname.slice(APP_BASE_PATH.length) || '/';
+  }
+  return pathname;
+}
+
+function getHostedPath(appPath: string): string {
+  const clean = appPath.startsWith('/') ? appPath : `/${appPath}`;
+  return `${APP_BASE_PATH}${clean === '/' ? '/' : clean}`;
+}
+
 const OWNER_BOOTSTRAP_EMAILS = [
   'awopejumichaelo@gmail.com',
   'akingbadeabosede@gmail.com',
@@ -102,9 +120,7 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [currentPath, setCurrentPath] = useState<string>(
-    () => window.location.pathname || '/'
-  );
+  const [currentPath, setCurrentPath] = useState<string>(() => getAppPath());
   const [authReady, setAuthReady] = useState(false);
   const [user, setUser] = useState<User | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
@@ -163,14 +179,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const navigate = useCallback((path: string) => {
     const clean = path.startsWith('/') ? path : `/${path}`;
-    window.history.pushState({}, '', clean);
+    window.history.pushState({}, '', getHostedPath(clean));
     setCurrentPath(clean);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   useEffect(() => {
     const handlePop = () => {
-      setCurrentPath(window.location.pathname || '/');
+      setCurrentPath(getAppPath());
     };
     window.addEventListener('popstate', handlePop);
     return () => window.removeEventListener('popstate', handlePop);
