@@ -30,6 +30,27 @@
   }
 }
 
+@keyframes mdk-eq {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: mdk-eq 0.9s ease-in-out infinite;
+}
+
+.animate-eq-2 {
+  animation: mdk-eq 0.72s ease-in-out 0.2s infinite;
+}
+
+.animate-eq-3 {
+  animation: mdk-eq 1.05s ease-in-out 0.35s infinite;
+}
+
 @media print {
   header,
   footer,

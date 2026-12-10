@@ -120,7 +120,7 @@ export const FloatingWidgets: React.FC = () => {
   return (
     <>
       {!isOnline && (
-        <div className="fixed bottom-4 left-4 z-50 flex items-center gap-2 rounded-lg bg-[#581D32] text-[#FFF9F0] px-3 py-1.5 text-xs font-medium shadow-lg no-print">
+        <div className="fixed bottom-18 left-4 z-50 flex items-center gap-2 rounded-lg bg-[#581D32] text-[#FFF9F0] px-3 py-1.5 text-xs font-medium shadow-lg no-print">
           <WifiOff className="w-3.5 h-3.5 text-[#C9A35C]" />
           Currently Offline
         </div>

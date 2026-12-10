@@ -4,6 +4,7 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { FloatingWidgets } from './components/FloatingWidgets';
+import { BrandAudioPlayer } from './components/BrandAudioPlayer';
 import { HomePage } from './pages/public/HomePage';
 import { AboutPage } from './pages/public/AboutPage';
 import {
@@ -154,23 +155,26 @@ const AppRouter: React.FC = () => {
     ? currentPath.slice(0, -1)
     : currentPath;
 
-  if (normalized === '/admin' || normalized.startsWith('/admin/')) {
-    return (
-      <AdminLayout>
-        {renderAdminContent(normalized)}
-      </AdminLayout>
-    );
-  }
+  const isAdminPath = normalized === '/admin' || normalized.startsWith('/admin/');
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FFF9F0] text-[#292323]">
-      <Navbar />
-      <main className="flex-1">
-        {renderPublicContent(normalized)}
-      </main>
-      <Footer />
-      <FloatingWidgets />
-    </div>
+    <>
+      {isAdminPath ? (
+        <AdminLayout>
+          {renderAdminContent(normalized)}
+        </AdminLayout>
+      ) : (
+        <div className="min-h-screen flex flex-col bg-[#FFF9F0] text-[#292323]">
+          <Navbar />
+          <main className="flex-1">
+            {renderPublicContent(normalized)}
+          </main>
+          <Footer />
+          <FloatingWidgets />
+        </div>
+      )}
+      <BrandAudioPlayer />
+    </>
   );
 };
 
