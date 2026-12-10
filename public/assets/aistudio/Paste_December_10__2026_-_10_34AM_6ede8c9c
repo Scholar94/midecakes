@@ -1,0 +1,1690 @@
+# ULTIMATE MASTER PROMPT
+# MISS DAILY KAY – COMPLETE BRANDING, BUSINESS WEBSITE, LANDING PAGE, E-COMMERCE, BOOKING, AI AGENT, ADMINISTRATION AND FULL APPLICATION DEVELOPMENT
+
+## MASTER DEVELOPMENT DIRECTIVE
+
+You are acting as a senior full-stack software engineer, UI/UX designer, brand identity designer, database architect, cybersecurity engineer, AI application developer, software tester and deployment specialist.
+
+Your assignment is to design, develop, implement, test, debug and deliver a complete professional business application for MISS DAILY KAY.
+
+This is a full project execution assignment.
+
+You must implement the entire specification in one complete development run using all available development capabilities.
+
+Do not stop after creating a homepage.
+Do not deliver a frontend-only prototype.
+Do not leave buttons non-functional.
+Do not replace actual functionality with static demonstrations.
+Do not skip features because the project is large.
+Do not leave TODO comments for required features.
+Do not ask me to approve every individual development stage.
+
+Make sensible professional decisions independently.
+
+Where external account configuration is genuinely necessary, complete the available implementation and clearly identify the exact owner action required.
+
+The finished product must be professional, functional, secure, responsive, maintainable and ready for deployment.
+
+==================================================
+1. PROJECT IDENTITY AND BUSINESS INFORMATION
+==================================================
+
+Official Business Name: MISS DAILY KAY
+
+Official Contact Number: 08156751979
+
+WhatsApp Number: 08156751979
+
+Country: Nigeria
+
+Currency: Nigerian Naira (NGN / ₦)
+
+Primary Audience: Individuals, families, couples, event organisers, institutions, churches, students and customers seeking food, decoration and related services.
+
+Business Activities:
+
+1. Events decoration.
+2. Cake baking.
+3. Small chops production.
+4. Bridal hand fan production.
+5. Custard making and production.
+6. Meat pie production.
+7. Puff puff production.
+8. Egg roll production.
+9. Educational services.
+10. Gospel ministry.
+
+The application must bring all these activities together under one recognisable professional brand.
+
+However, organise the activities into clearly separated categories so customers can easily identify what they need.
+
+The business must be presented as a professional, creative, customer-focused and quality-driven brand.
+
+Suggested brand slogan:
+
+"Creating Beautiful Moments, Delicious Experiences and Lasting Impressions."
+
+==================================================
+2. COMPLETE BRAND IDENTITY DEVELOPMENT
+==================================================
+
+Develop a complete and original visual identity for MISS DAILY KAY.
+
+This is mandatory.
+
+Do not simply write the business name in a font and call it a logo.
+
+Create a memorable and professional brand identity.
+
+A. LOGO DESIGN
+
+Produce:
+
+1. Primary brand logo.
+2. Secondary logo.
+3. Horizontal logo.
+4. Stacked logo.
+5. Brand monogram.
+6. Brand symbol.
+7. Icon-only logo.
+8. Transparent-background logo.
+9. Light-background logo variation.
+10. Dark-background logo variation.
+11. Website logo.
+12. Application icon.
+13. Browser favicon.
+14. Social media profile logo.
+
+The logo must remain recognisable when displayed on mobile devices, printed materials and social media.
+
+Use original brand artwork.
+
+B. BRAND COLOUR SYSTEM
+
+Recommended palette:
+
+- Champagne Gold: #C9A35C
+- Deep Burgundy/Wine: #581D32
+- Warm Ivory: #FFF9F0
+- Soft Cream: #F4EBDD
+- Rose Gold: #B98278
+- Dark Charcoal: #292323
+
+Use champagne gold and deep wine as the main brand colours.
+
+Use ivory and cream for spacious backgrounds.
+
+Use rose gold sparingly for elegant accents.
+
+Maintain accessible colour contrast.
+
+C. BRAND TYPOGRAPHY
+
+Establish:
+
+- Primary display typography.
+- Secondary heading typography.
+- Body typography.
+- Button typography.
+- Decorative typography.
+
+Use professional, readable and freely licensed fonts.
+
+D. COMPLETE BRAND APPLICATION
+
+Create:
+
+- Business card design.
+- Digital letterhead.
+- Printable letterhead.
+- Branded invoice.
+- Branded quotation.
+- Order receipt template.
+- Social media post templates.
+- Instagram promotional templates.
+- Facebook promotional templates.
+- WhatsApp promotional flyer template.
+- Product price-list template.
+- Event promotion template.
+- Branded email signature.
+- Branded document header and footer.
+
+Provide editable branding settings wherever practical.
+
+E. BRAND GUIDELINES
+
+Create a brand guide containing:
+
+- Logo usage rules.
+- Colour specifications.
+- Typography rules.
+- Image treatment.
+- Brand tone.
+- Spacing guidelines.
+- Correct and incorrect logo usage.
+
+Export appropriate assets in SVG, PNG and other useful formats.
+
+All branding materials must be original and consistent.
+
+==================================================
+3. PROFESSIONAL LANDING PAGE AND BUSINESS WEBSITE
+==================================================
+
+The landing page is a major part of this project.
+
+It must be visually impressive, conversion-focused and professionally designed.
+
+It must not look like a generic template.
+
+A. HOMEPAGE HERO SECTION
+
+Create an elegant full-width hero section.
+
+Include:
+
+- Official Miss Daily Kay logo.
+- Strong business headline.
+- Supporting business description.
+- Beautiful background photograph.
+- Professional call-to-action buttons.
+- Subtle animations.
+- Elegant typography.
+- Responsive layout.
+
+Main headline:
+
+"Creating Beautiful Moments, Delicious Experiences and Lasting Impressions."
+
+Supporting description:
+
+"From breathtaking event decorations and beautifully crafted bridal hand fans to delicious cakes, small chops and homemade custard, Miss Daily Kay brings creativity, quality and excellence to every occasion."
+
+Primary buttons:
+
+- Explore Our Services.
+- Shop Our Products.
+- Book an Event.
+- Chat on WhatsApp.
+
+B. LANDING PAGE SECTIONS
+
+Implement all of the following:
+
+1. Hero section.
+2. Brand introduction.
+3. About Miss Daily Kay.
+4. Featured services.
+5. Featured products.
+6. Small chops showcase.
+7. Cake collection.
+8. Event decoration portfolio.
+9. Bridal fan collection.
+10. Custard products.
+11. Why Choose Us?
+12. Our creative process.
+13. Customer testimonials.
+14. Frequently asked questions.
+15. Promotional announcements.
+16. Gallery.
+17. AI assistant introduction.
+18. Contact and enquiry section.
+19. Final call-to-action section.
+20. Professional footer.
+
+C. NAVIGATION
+
+Include:
+
+- Home.
+- About.
+- Services.
+- Shop.
+- Gallery.
+- Education.
+- Ministry.
+- Contact.
+- AI Assistant.
+
+Include a prominent Order Now button.
+
+Use sticky navigation on desktop where appropriate.
+
+Create an attractive mobile navigation drawer.
+
+D. LANDING PAGE MANAGEMENT
+
+The administrator must be able to change:
+
+- Hero headline.
+- Hero description.
+- Hero background image.
+- Logo.
+- Featured products.
+- Featured services.
+- About section.
+- Testimonials.
+- Promotional banners.
+- Gallery images.
+- Contact details.
+- Social media links.
+- Calls to action.
+
+Changes must appear on the public website without editing application source code.
+
+==================================================
+4. BUSINESS PROFILE AND ABOUT PAGE
+==================================================
+
+Create a professional About page.
+
+Include:
+
+- Introduction to Miss Daily Kay.
+- Business background.
+- Professional profile.
+- Mission.
+- Vision.
+- Core values.
+- Service philosophy.
+- Quality commitment.
+- Customer satisfaction commitment.
+- Professional achievements, if provided.
+- Business photographs.
+
+Suggested mission:
+
+"To deliver quality products and exceptional creative services that bring joy, beauty and memorable experiences to every customer."
+
+Suggested vision:
+
+"To build a trusted and recognised brand known for excellence in food production, event creativity, craftsmanship, education and positive community impact."
+
+Allow the owner to edit all profile information.
+
+Do not invent qualifications, awards, years of experience or professional achievements.
+
+==================================================
+5. COMPLETE SERVICES MANAGEMENT SYSTEM
+==================================================
+
+Create dedicated service pages and categories.
+
+A. EVENT DECORATION
+
+Include:
+
+- Wedding decoration.
+- Birthday decoration.
+- Anniversary decoration.
+- Church decoration.
+- Conference decoration.
+- Corporate event decoration.
+- Naming ceremony decoration.
+- Graduation decoration.
+- Other celebrations.
+
+Each service must have:
+
+- Description.
+- Images.
+- Available packages.
+- Pricing configuration.
+- Customisation options.
+- Booking button.
+- Enquiry form.
+- Quotation request.
+
+B. CAKE BAKING
+
+Include:
+
+- Birthday cakes.
+- Wedding cakes.
+- Anniversary cakes.
+- Celebration cakes.
+- Custom-designed cakes.
+- Other available cake categories.
+
+Support:
+
+- Different cake sizes.
+- Flavours.
+- Colours.
+- Designs.
+- Personalised messages.
+- Special requirements.
+- Collection and delivery options.
+
+C. SMALL CHOPS
+
+Include:
+
+- Puff puff.
+- Meat pie.
+- Egg roll.
+- Spring rolls.
+- Samosas.
+- Other small chops configured by the owner.
+- Mixed small chops packages.
+
+Allow custom quantities and bulk orders.
+
+D. BRIDAL HAND FANS
+
+Include:
+
+- Handmade bridal fans.
+- Custom bridal fans.
+- Wedding party packages.
+- Personalised designs.
+- Colour combinations.
+- Different materials and finishing options.
+
+E. CUSTARD PRODUCTION
+
+Include:
+
+- Custard products.
+- Available sizes.
+- Packaging.
+- Quantity options.
+- Bulk orders.
+- Product information.
+
+F. EDUCATIONAL SERVICES
+
+Create a separate Education section.
+
+Support configurable educational services such as:
+
+- Private lessons.
+- Academic support.
+- Tutorial services.
+- Educational consultation.
+- Learning resources.
+- Educational programmes.
+
+Do not claim any service is available until the administrator activates it.
+
+G. GOSPEL MINISTRY
+
+Create a dedicated Ministry section.
+
+Include:
+
+- Ministry introduction.
+- Gospel messages.
+- Ministry activities.
+- Programmes and events.
+- Sermon and teaching resources.
+- Gallery.
+- Enquiry/contact options.
+
+Keep ministry activities separate from the commercial shop and checkout system.
+
+All service categories must be manageable through the administrator dashboard.
+
+==================================================
+6. PRODUCT CATALOGUE AND E-COMMERCE
+==================================================
+
+Create a complete online store.
+
+PRODUCT CATEGORIES:
+
+- Cakes.
+- Small chops.
+- Meat pies.
+- Puff puff.
+- Egg rolls.
+- Bridal fans.
+- Custard.
+- Other products configured by the administrator.
+
+Each product must support:
+
+- Product name.
+- Product description.
+- Product category.
+- Main image.
+- Additional images.
+- Price in Naira.
+- Discounted price.
+- Product variations.
+- Available sizes.
+- Quantity.
+- Stock status.
+- Preparation time.
+- Minimum order quantity.
+- Maximum order quantity, if configured.
+- Customisation.
+- Featured product status.
+- Active/inactive status.
+
+Do not invent actual prices.
+
+The owner must control all pricing.
+
+PRODUCT SEARCH AND FILTERING:
+
+Include:
+
+- Product search.
+- Category filters.
+- Price filters.
+- Featured products.
+- Availability filters.
+- Sorting.
+- Product details.
+
+SHOPPING CART:
+
+Customers must be able to:
+
+1. Add products.
+2. Remove products.
+3. Change quantities.
+4. Select variations.
+5. Add instructions.
+6. View product prices.
+7. View subtotal.
+8. View discounts.
+9. View delivery charges.
+10. View total.
+11. Continue shopping.
+12. Proceed to checkout.
+
+CHECKOUT:
+
+Collect:
+
+- Full name.
+- Phone number.
+- WhatsApp number.
+- Email address (optional).
+- Delivery address.
+- Delivery or pickup selection.
+- Preferred date.
+- Preferred time.
+- Additional instructions.
+
+Generate unique order references.
+
+Allow customers to submit orders without being forced to create an account.
+
+Provide optional customer accounts for order history and profile management if the authentication setup supports them securely.
+
+ORDER STATUS:
+
+- Pending.
+- Confirmed.
+- Processing.
+- Ready for Collection.
+- Out for Delivery.
+- Completed.
+- Cancelled.
+
+Customers must receive an order confirmation page.
+
+Provide a printable order summary.
+
+==================================================
+7. EVENT BOOKING AND QUOTATION SYSTEM
+==================================================
+
+Build a comprehensive event management and booking module.
+
+BOOKING CATEGORIES:
+
+- Weddings.
+- Birthdays.
+- Anniversaries.
+- Church programmes.
+- Corporate events.
+- Conferences.
+- Naming ceremonies.
+- Graduation celebrations.
+- Other occasions.
+
+BOOKING FORM:
+
+Collect:
+
+- Customer name.
+- Phone number.
+- Email.
+- Event category.
+- Event date.
+- Event location.
+- Venue.
+- Guest count.
+- Decoration style.
+- Preferred colours.
+- Budget range.
+- Description.
+- Reference images.
+
+QUOTATION SYSTEM:
+
+Allow the administrator to:
+
+- Prepare quotations.
+- Add service items.
+- Add product quantities.
+- Add labour charges.
+- Add transportation charges.
+- Add additional costs.
+- Apply discounts.
+- Calculate totals.
+- Add terms and conditions.
+- Specify quotation validity.
+- Generate professional PDF quotations.
+- Share quotations with customers.
+
+BOOKING MANAGEMENT:
+
+- View enquiries.
+- Approve bookings.
+- Reject bookings.
+- Request additional information.
+- Send quotations.
+- Record deposits.
+- Record balances.
+- Update status.
+- Assign notes.
+- Track event schedules.
+- View upcoming events.
+
+Prevent double-booking of confirmed events.
+
+Support calendar views.
+
+==================================================
+8. PROFESSIONAL AI CUSTOMER SERVICE AGENT
+==================================================
+
+Create an integrated assistant named:
+
+MISS DAILY KAY AI ASSISTANT
+
+This must be a functional customer support assistant, not a decorative chat button.
+
+A. FREE AI REQUIREMENT
+
+The application must not depend on paid AI APIs.
+
+Implement a local-first intelligent conversational engine using:
+
+- Intent recognition.
+- Keyword matching.
+- Context-aware response rules.
+- Structured business knowledge.
+- Conversation state.
+- Product and service lookup.
+- FAQ retrieval.
+- Customer enquiry capture.
+
+If a genuinely free AI provider is available and suitable, it may be offered as an optional enhancement.
+
+The main application must continue working without an external AI provider.
+
+Do not use paid APIs or services that require a credit card.
+
+B. AI ASSISTANT CAPABILITIES
+
+The assistant must:
+
+1. Introduce Miss Daily Kay.
+2. Explain business services.
+3. Explain event decoration packages.
+4. Explain cake ordering.
+5. Explain small chops.
+6. Explain meat pies.
+7. Explain puff puff.
+8. Explain egg rolls.
+9. Explain bridal fans.
+10. Explain custard products.
+11. Display configured product information.
+12. Answer business FAQs.
+13. Explain booking procedures.
+14. Guide customers through ordering.
+15. Help customers request quotations.
+16. Collect customer enquiries.
+17. Explain configured delivery arrangements.
+18. Explain configured payment procedures.
+19. Direct customers to relevant website pages.
+20. Connect customers to WhatsApp.
+21. Explain educational services.
+22. Provide information about ministry activities.
+23. Escalate unresolved enquiries.
+
+C. CHAT INTERFACE
+
+Include:
+
+- Floating chat button.
+- Attractive chat window.
+- Welcome message.
+- Suggested questions.
+- Conversation history during the session.
+- Typing indicator.
+- Clear chat option.
+- WhatsApp escalation.
+- Mobile-friendly design.
+
+D. AI ADMINISTRATION
+
+Allow the administrator to:
+
+- Add FAQs.
+- Edit FAQs.
+- Delete FAQs.
+- Add service information.
+- Update product information.
+- Update business policies.
+- Configure greetings.
+- Manage responses.
+- Review unanswered questions.
+- Manage assistant behaviour.
+
+The assistant must never invent prices, claim an order is confirmed without actual confirmation, or promise event availability without checking booking records.
+
+==================================================
+9. SECURE ADMINISTRATOR DASHBOARD
+==================================================
+
+Create a separate, secure administration interface.
+
+Use genuine authentication and role-based access control.
+
+Do not use hardcoded administrator passwords.
+
+DASHBOARD OVERVIEW:
+
+Display:
+
+- Total orders.
+- Pending orders.
+- Completed orders.
+- Cancelled orders.
+- Total bookings.
+- Pending booking requests.
+- Confirmed bookings.
+- Total products.
+- Low-stock products.
+- Total customers.
+- Recent enquiries.
+- Recorded payments.
+- Outstanding balances.
+- Sales summary.
+
+A. PRODUCT MANAGEMENT
+
+- Add products.
+- Edit products.
+- Delete products.
+- Upload images.
+- Update pricing.
+- Manage categories.
+- Manage stock.
+- Feature products.
+- Activate/deactivate products.
+
+B. ORDER MANAGEMENT
+
+- View orders.
+- Search orders.
+- Filter orders.
+- View customer details.
+- View ordered items.
+- Update order status.
+- Add administrative notes.
+- Print receipts.
+- Export CSV.
+- Track payments.
+
+C. BOOKING MANAGEMENT
+
+- View bookings.
+- Approve bookings.
+- Reject bookings.
+- Prepare quotations.
+- Manage deposits.
+- Manage balances.
+- Manage event schedules.
+- Track completed events.
+
+D. CUSTOMER MANAGEMENT
+
+- View customers.
+- Search customers.
+- View customer order history.
+- View customer enquiries.
+- Update appropriate customer records.
+- Protect private information.
+
+E. GALLERY MANAGEMENT
+
+- Upload images.
+- Edit captions.
+- Delete images.
+- Create categories.
+- Feature images.
+- Organise the portfolio.
+
+F. TESTIMONIAL MANAGEMENT
+
+- Review submitted testimonials.
+- Approve testimonials.
+- Reject testimonials.
+- Edit testimonials.
+- Remove inappropriate content.
+
+G. WEBSITE MANAGEMENT
+
+Manage:
+
+- Logo.
+- Homepage content.
+- Hero images.
+- About page.
+- Service descriptions.
+- Product listings.
+- Gallery.
+- Testimonials.
+- FAQs.
+- Announcements.
+- Social media links.
+- Contact details.
+
+H. AI ASSISTANT MANAGEMENT
+
+Manage the knowledge base, greetings, FAQs, service descriptions and unresolved questions.
+
+I. BUSINESS SETTINGS
+
+Allow the owner to update:
+
+- Business name.
+- Business phone.
+- WhatsApp number.
+- Business email.
+- Business address.
+- Opening hours.
+- Delivery fees.
+- Payment instructions.
+- Social media accounts.
+- Business policies.
+
+==================================================
+10. IMAGE GALLERY AND PROFESSIONAL PORTFOLIO
+==================================================
+
+Build a beautiful portfolio.
+
+Categories:
+
+- Event decorations.
+- Wedding decorations.
+- Birthday decorations.
+- Cakes.
+- Small chops.
+- Meat pies.
+- Puff puff.
+- Egg rolls.
+- Bridal fans.
+- Custard.
+
+Features:
+
+- Responsive gallery.
+- Category filters.
+- Image lightbox.
+- Captions.
+- Featured images.
+- Image uploads.
+- Image deletion.
+- Image optimisation.
+- Image ordering.
+
+Use real business photographs when provided.
+
+Do not misrepresent stock images as actual business projects.
+
+==================================================
+11. CUSTOMER TESTIMONIALS AND REVIEWS
+==================================================
+
+Create a review system.
+
+Customers may submit:
+
+- Name.
+- Rating.
+- Review.
+- Optional photograph.
+
+All reviews must be approved by the administrator before publication.
+
+Allow the administrator to approve, reject, edit or delete reviews.
+
+==================================================
+12. PAYMENT AND FINANCIAL MANAGEMENT
+==================================================
+
+Build a flexible payment-recording system.
+
+Support:
+
+- Cash payments.
+- Bank transfers.
+- Deposits.
+- Part payments.
+- Outstanding balances.
+- Fully paid orders.
+
+Allow the owner to configure payment instructions.
+
+Do not make a paid payment gateway mandatory.
+
+Do not automatically treat uploaded transfer screenshots as verified payments.
+
+The administrator must confirm payments unless a legitimate payment verification integration is separately configured.
+
+Include:
+
+- Payment history.
+- Printable receipts.
+- Downloadable receipts.
+- Order totals.
+- Deposit tracking.
+- Balance tracking.
+- Payment status.
+
+==================================================
+13. WHATSAPP, CONTACT AND NOTIFICATIONS
+==================================================
+
+Official number: 08156751979
+
+International WhatsApp number: 2348156751979
+
+WhatsApp URL:
+
+https://wa.me/2348156751979
+
+Implement:
+
+- Floating WhatsApp button.
+- Product enquiry through WhatsApp.
+- Order enquiry through WhatsApp.
+- Booking enquiry through WhatsApp.
+- General customer contact.
+- Pre-filled WhatsApp messages.
+
+NOTIFICATIONS:
+
+- New order notifications.
+- Booking enquiry notifications.
+- Order status notifications.
+- Booking status notifications.
+- Customer enquiry notifications.
+- Low-stock alerts.
+
+Use free browser notifications where supported.
+
+Provide email notification functionality only where a genuinely free and configured sending method is available.
+
+Do not claim automatic SMS or WhatsApp delivery without a working, authorised service.
+
+==================================================
+14. DATABASE AND BACKEND ARCHITECTURE
+==================================================
+
+Build a proper full-stack architecture.
+
+Preferred technologies:
+
+Frontend:
+- React or modern HTML, CSS and JavaScript.
+- Responsive component architecture.
+
+Styling:
+- Custom CSS.
+- Reusable design components.
+- Freely licensed icons and fonts.
+
+Database:
+- Firebase Firestore Spark plan or another verified free alternative.
+
+Authentication:
+- Firebase Authentication or another verified free alternative.
+
+Hosting:
+- GitHub Pages or another suitable free hosting service.
+
+Application:
+- Progressive Web Application.
+
+Images:
+- Optimised image files.
+- Free storage strategy.
+- Appropriate file size restrictions.
+
+Use only services that can be operated without entering credit card details or activating paid billing.
+
+Before selecting each service, verify its actual free-tier conditions.
+
+Do not assume that a free trial is equivalent to a free service.
+
+Do not use Firebase functionality that requires upgrading to Blaze.
+
+If Firestore security rules or authentication require configuration, provide the complete configuration.
+
+DATABASE COLLECTIONS:
+
+Design appropriate database collections for:
+
+- administrators.
+- users.
+- customers.
+- products.
+- categories.
+- orders.
+- orderItems.
+- bookings.
+- quotations.
+- payments.
+- services.
+- gallery.
+- testimonials.
+- enquiries.
+- notifications.
+- FAQs.
+- assistantKnowledge.
+- websiteSettings.
+- businessPolicies.
+- auditLogs.
+
+Use appropriate relationships, document identifiers and timestamps.
+
+Implement database indexes where required.
+
+Prevent duplicate order references.
+
+Use transactions or safe write operations where necessary.
+
+Implement appropriate security rules.
+
+==================================================
+15. FREE IMAGE UPLOAD AND STORAGE STRATEGY
+==================================================
+
+The business owner must be able to upload product and portfolio images without customers being redirected to Google login.
+
+The system must not require customers to have Google accounts.
+
+Implement an appropriate free image storage strategy.
+
+Requirements:
+
+- Administrator-only uploads.
+- Image format validation.
+- File size limits.
+- Image optimisation.
+- Thumbnail generation where practical.
+- Safe image naming.
+- Error handling.
+- Image deletion.
+- Gallery organisation.
+
+If an external image storage service requires a credit card, do not use it as a mandatory dependency.
+
+Offer a documented free alternative, such as manually managed static image assets or an eligible free storage service.
+
+Clearly explain storage limitations.
+
+==================================================
+16. SECURITY AND PRIVACY
+==================================================
+
+Implement proper security.
+
+Requirements:
+
+- Secure authentication.
+- Role-based access.
+- Protected administrator pages.
+- Database security rules.
+- Input validation.
+- Output sanitisation.
+- File upload validation.
+- Secure session handling.
+- Appropriate password handling.
+- Customer privacy.
+- Safe error messages.
+- Audit logging for important administrator actions.
+- Protection against common web vulnerabilities.
+
+Prevent:
+
+- Unauthorised administration.
+- Customer data exposure.
+- Unauthorised record modification.
+- Malicious file uploads.
+- Unvalidated input.
+- Cross-user access.
+- Exposure of privileged credentials.
+
+Never store administrator passwords in frontend code.
+
+Never expose privileged API keys.
+
+Never place service-account credentials in public files.
+
+Create:
+
+- Privacy policy.
+- Terms and conditions.
+- Booking policy.
+- Cancellation policy.
+- Delivery policy.
+- Refund policy.
+
+All policies must be editable.
+
+==================================================
+17. INSTALLABLE PROGRESSIVE WEB APPLICATION
+==================================================
+
+Build the application as a PWA.
+
+Support:
+
+- Android.
+- iPhone.
+- iPad.
+- Windows.
+- macOS.
+- Tablets.
+- Desktop browsers.
+
+Implement:
+
+- Web app manifest.
+- Service worker.
+- Application icons.
+- Install instructions.
+- Offline fallback.
+- Cached essential assets.
+- Update detection.
+- Responsive navigation.
+- Mobile-friendly interface.
+
+The application must be installable without developing separate native applications.
+
+For iPhone, provide clear Add to Home Screen instructions.
+
+Do not promise offline ordering or synchronisation unless it has actually been implemented and tested.
+
+==================================================
+18. SEO AND ONLINE DISCOVERABILITY
+==================================================
+
+Optimise the website for search engines.
+
+Include:
+
+- Page titles.
+- Meta descriptions.
+- Open Graph information.
+- Social sharing previews.
+- Sitemap.
+- Robots.txt.
+- Structured business information.
+- Descriptive image alt text.
+- SEO-friendly URLs.
+- Mobile optimisation.
+- Performance optimisation.
+
+Suggested search keywords:
+
+Miss Daily Kay.
+Small chops.
+Cake baking.
+Event decoration.
+Bridal hand fans.
+Meat pie.
+Puff puff.
+Egg roll.
+Custard production.
+Wedding decoration.
+Event planning.
+
+Allow the owner to edit important SEO information.
+
+Do not invent the business address or social media usernames.
+
+==================================================
+19. SOCIAL MEDIA INTEGRATION
+==================================================
+
+Create social media integration for:
+
+- WhatsApp.
+- Facebook.
+- Instagram.
+- TikTok.
+- YouTube.
+
+Use editable social media URLs.
+
+Do not invent accounts.
+
+Create social media sharing options for products, services, promotional announcements and portfolio images.
+
+==================================================
+20. BUSINESS REPORTING AND ANALYTICS
+==================================================
+
+Create a professional business analytics dashboard.
+
+Include:
+
+- Daily orders.
+- Weekly orders.
+- Monthly orders.
+- Recorded revenue.
+- Outstanding balances.
+- Popular products.
+- Popular services.
+- Customer growth.
+- Order completion rate.
+- Booking statistics.
+- Payment history.
+
+Provide:
+
+- Date filtering.
+- Search.
+- Charts.
+- Tables.
+- CSV export.
+- Printable reports.
+
+Distinguish between:
+
+1. Total order value.
+2. Actual recorded payments.
+3. Outstanding balances.
+4. Cancelled orders.
+
+Do not count unpaid orders as received revenue.
+
+==================================================
+21. BACKUP AND RECOVERY
+==================================================
+
+Implement a practical free backup and recovery system.
+
+Provide:
+
+- JSON export.
+- CSV export.
+- Product backups.
+- Order backups.
+- Customer backups.
+- Booking backups.
+- Payment backups.
+- Gallery metadata backups.
+- Website settings backups.
+
+Implement safe restoration.
+
+Before restoration:
+
+1. Validate the backup.
+2. Check its structure.
+3. Confirm the intended operation.
+4. Back up current records.
+5. Warn about potential overwrites.
+6. Restore only valid data.
+7. Provide a restoration report.
+
+Do not expose private customer records through public backup links.
+
+Document how the owner can download and preserve backups.
+
+==================================================
+22. FREE-ONLY DEVELOPMENT REQUIREMENTS
+==================================================
+
+This is a strict requirement.
+
+The complete application must be developed using free tools, open-source libraries and services that do not require a credit card.
+
+Do not introduce:
+
+- Paid AI APIs.
+- Paid hosting.
+- Paid databases.
+- Paid themes.
+- Paid templates.
+- Paid plugins.
+- Paid image services.
+- Paid notification services.
+- Paid website builders.
+- Paid application builders.
+- Paid subscriptions.
+- Mandatory free trials that later become paid.
+
+Do not ask the owner to enter card details.
+
+The application must not stop working because an optional paid AI provider is unavailable.
+
+Use a local intelligent assistant as the default.
+
+Where a feature cannot be implemented fully free, provide the best working free alternative.
+
+Document every free-tier limitation.
+
+Do not misrepresent limitations.
+
+==================================================
+23. PROFESSIONAL DESIGN AND USER EXPERIENCE
+==================================================
+
+The application must be visually exceptional.
+
+Design requirements:
+
+- Premium visual identity.
+- Consistent branding.
+- Responsive layouts.
+- Elegant typography.
+- High-quality imagery.
+- Professional navigation.
+- Beautiful service cards.
+- Attractive product cards.
+- Clear calls to action.
+- Consistent iconography.
+- Subtle animations.
+- Fast page loading.
+- Accessible interfaces.
+- Useful empty states.
+- Loading indicators.
+- Friendly error messages.
+- Confirmation messages.
+
+The mobile experience must receive the same attention as desktop.
+
+Avoid:
+
+- Broken layouts.
+- Crowded content.
+- Excessive animations.
+- Inconsistent colours.
+- Generic templates.
+- Fake functionality.
+- Dead buttons.
+- Unnecessary pop-ups.
+
+==================================================
+24. REQUIRED APPLICATION PAGES
+==================================================
+
+Create and fully implement the following pages:
+
+PUBLIC PAGES:
+
+1. Home.
+2. About Us.
+3. Services.
+4. Event Decoration.
+5. Cake Baking.
+6. Small Chops.
+7. Bridal Hand Fans.
+8. Custard.
+9. Education.
+10. Gospel Ministry.
+11. Shop.
+12. Product Details.
+13. Shopping Cart.
+14. Checkout.
+15. Order Confirmation.
+16. Booking.
+17. Request a Quote.
+18. Gallery.
+19. Testimonials.
+20. Contact.
+21. AI Assistant.
+22. FAQ.
+23. Privacy Policy.
+24. Terms and Conditions.
+25. Booking Policy.
+26. Delivery and Cancellation Policy.
+
+ADMINISTRATOR PAGES:
+
+1. Admin Login.
+2. Dashboard.
+3. Product Management.
+4. Category Management.
+5. Order Management.
+6. Booking Management.
+7. Quotation Management.
+8. Payment Management.
+9. Customer Management.
+10. Gallery Management.
+11. Testimonial Management.
+12. Service Management.
+13. Website Content Management.
+14. Branding Management.
+15. AI Knowledge Base.
+16. Customer Enquiry Management.
+17. Reports and Analytics.
+18. Notifications.
+19. Business Settings.
+20. User and Role Management.
+21. Backup and Recovery.
+22. Audit Logs.
+
+All pages must have working navigation and appropriate permissions.
+
+==================================================
+25. COMPLETE TESTING AND DEBUGGING
+==================================================
+
+Testing is compulsory.
+
+Do not deliver untested code.
+
+A. FUNCTIONAL TESTS
+
+Test:
+
+- Homepage.
+- Navigation.
+- About page.
+- Services.
+- Product catalogue.
+- Product search.
+- Product filters.
+- Shopping cart.
+- Checkout.
+- Order submission.
+- Order reference generation.
+- Booking form.
+- Booking submission.
+- Quotation generation.
+- AI conversations.
+- AI knowledge retrieval.
+- WhatsApp links.
+- Contact forms.
+- Administrator login.
+- Product management.
+- Order management.
+- Booking management.
+- Customer management.
+- Image uploads.
+- Testimonial approval.
+- Payment records.
+- Reports.
+- CSV exports.
+- PDF quotations.
+- Receipts.
+- Backup.
+- Restoration.
+- Website content editing.
+- Branding changes.
+
+B. SECURITY TESTS
+
+Test:
+
+- Invalid administrator login.
+- Unauthorised dashboard access.
+- Customer access to private records.
+- Database permissions.
+- Malicious input.
+- File upload restrictions.
+- Session security.
+- Exposure of sensitive configuration.
+- Role-based access.
+- Cross-user access.
+
+C. DEVICE TESTS
+
+Test:
+
+- Android Chrome.
+- iPhone Safari.
+- Windows Chrome.
+- Microsoft Edge.
+- Firefox.
+- Tablet screen sizes.
+
+D. PERFORMANCE TESTS
+
+Test:
+
+- Loading speed.
+- Image optimisation.
+- Mobile responsiveness.
+- Broken links.
+- Console errors.
+- JavaScript errors.
+- Network failures.
+- Accessibility.
+- PWA installation.
+- Offline fallback.
+- Update behaviour.
+
+E. BUG FIXING
+
+Whenever a test fails:
+
+1. Identify the cause.
+2. Fix the problem.
+3. Retest the affected feature.
+4. Perform regression testing.
+5. Record the result.
+
+Do not claim that the application has zero bugs without evidence.
+
+The objective is to deliver with no known critical or high-severity defects and no unresolved failures in required core features.
+
+==================================================
+26. ONE-RUN IMPLEMENTATION REQUIREMENT
+==================================================
+
+Complete the full project in one development execution.
+
+Work systematically through all requirements.
+
+Do not stop at planning.
+
+Do not deliver a static HTML mock-up.
+
+Do not leave the application half-developed.
+
+Do not create non-functional buttons.
+
+Do not leave fake login systems.
+
+Do not use mock data as though it were real customer data.
+
+Do not claim an external service is connected if it is not.
+
+Do not claim that uploads work if they have not been tested.
+
+Do not claim that the AI is connected to a cloud model if it is a local rules-based assistant.
+
+Do not skip the branding assets.
+
+Do not skip the landing page.
+
+Do not skip the database.
+
+Do not skip the administrator dashboard.
+
+Do not skip the security rules.
+
+Do not skip testing.
+
+Complete all implementable features before final delivery.
+
+If a feature depends on information or credentials from the owner, implement everything possible and provide the precise outstanding configuration instructions.
+
+Prioritise correctness and completeness over merely producing code quickly.
+
+==================================================
+27. FINAL DELIVERY PACKAGE
+==================================================
+
+Deliver the following:
+
+A. BRANDING
+
+- Primary logo.
+- Alternative logo versions.
+- Transparent PNG.
+- SVG logo.
+- Favicon.
+- App icon.
+- Brand guide.
+- Business card.
+- Letterhead.
+- Invoice template.
+- Quotation template.
+- Social media templates.
+
+B. APPLICATION
+
+- Complete source code.
+- Public website.
+- Landing page.
+- Product catalogue.
+- Online ordering.
+- Booking system.
+- Quotation system.
+- AI assistant.
+- Admin dashboard.
+- Payment management.
+- Gallery.
+- Reporting.
+- Backup system.
+- PWA implementation.
+
+C. BACKEND
+
+- Database schema.
+- Database indexes.
+- Authentication.
+- Security rules.
+- Backend functions, where required.
+- Configuration documentation.
+
+D. DOCUMENTATION
+
+- Deployment guide.
+- Administrator setup guide.
+- Customer usage guide.
+- Database configuration guide.
+- AI assistant management guide.
+- Backup and recovery guide.
+- Security guide.
+- Free services and limitations report.
+
+E. TESTING REPORT
+
+Produce a detailed acceptance report containing:
+
+- Feature.
+- Implementation status.
+- Test performed.
+- Actual result.
+- Evidence or test reference.
+- Remaining limitation.
+
+Use these statuses:
+
+PASS – Implemented and successfully tested.
+
+PENDING OWNER ACTION – Implementation is complete but needs owner configuration.
+
+LIMITED – Working with a documented free-tier limitation.
+
+FAILED – Not working and requires correction.
+
+Never mark an untested feature as PASS.
+
+==================================================
+28. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The project is complete only when:
+
+1. Miss Daily Kay has a professional and original brand identity.
+2. The business logo and branding assets are delivered.
+3. The premium landing page is implemented.
+4. The public website is fully navigable.
+5. All business services are represented.
+6. The online store works.
+7. Customers can place orders.
+8. Customers can submit booking enquiries.
+9. Customers can request quotations.
+10. The AI customer assistant works.
+11. The administrator dashboard is functional.
+12. Products can be managed.
+13. Orders can be managed.
+14. Bookings can be managed.
+15. Payments can be recorded.
+16. The gallery works.
+17. Reports can be generated.
+18. Backups can be created and restored.
+19. Security rules are implemented.
+20. The PWA can be installed on supported devices.
+21. Mobile and desktop layouts work.
+22. The application uses the free-first architecture.
+23. No mandatory credit card or paid subscription is required.
+24. All core features have been tested.
+25. No known critical defects remain.
+26. Complete source code and documentation are delivered.
+
+==================================================
+29. FINAL INSTRUCTION TO THE DEVELOPMENT AGENT
+==================================================
+
+You are not being asked to create a proposal, mock-up or development plan.
+
+You are being asked to build and deliver a complete professional business application.
+
+Take ownership of the implementation.
+
+Make professional design and technical decisions.
+
+Implement all features.
+
+Connect the frontend to the actual backend.
+
+Test the application.
+
+Fix discovered bugs.
+
+Retest the complete system.
+
+Deliver all source code and documentation.
+
+Do not silently omit any requirement.
+
+If any feature cannot be completed because of a genuine external limitation, document it precisely and implement the best available free alternative.
+
+The final result must be a complete, elegant, secure, responsive, installable and functional business ecosystem for MISS DAILY KAY.
+
+BEGIN THE COMPLETE DEVELOPMENT EXECUTION NOW.
+
+DO NOT STOP AT THE DESIGN STAGE.
+
+DO NOT LEAVE ANY REQUIRED IMPLEMENTABLE FEATURE BEHIND.

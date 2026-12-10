@@ -1,0 +1,531 @@
+{
+  "entities": {
+    "Administrator": {
+      "title": "Administrator",
+      "description": "Authorized business administrator with role-based access.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 160 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["super_admin", "manager", "staff"] },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "role", "active", "createdAt", "updatedAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Registered user public profile.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII for registered user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "whatsapp": { "type": "string", "maxLength": 30 },
+        "address": { "type": "string", "maxLength": 300 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "updatedAt"]
+    },
+    "Customer": {
+      "title": "Customer",
+      "description": "Customer directory record managed by administrators.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "whatsapp": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 300 },
+        "notes": { "type": "string", "maxLength": 1000 },
+        "totalOrders": { "type": "number" },
+        "totalSpent": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fullName", "phone", "totalOrders", "totalSpent", "createdAt", "updatedAt"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Product and service category definition.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 80 },
+        "slug": { "type": "string", "maxLength": 80, "pattern": "^[a-z0-9\\-]+$" },
+        "description": { "type": "string", "maxLength": 500 },
+        "sortOrder": { "type": "number" },
+        "active": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "slug", "sortOrder", "active", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Online store product managed by administrators.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 140 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "category": { "type": "string", "maxLength": 80 },
+        "mainImage": { "type": "string", "maxLength": 500 },
+        "additionalImages": { "type": "array" },
+        "price": { "type": "number" },
+        "discountPrice": { "type": "number" },
+        "variations": { "type": "array" },
+        "sizes": { "type": "array" },
+        "stockQuantity": { "type": "number" },
+        "stockStatus": { "type": "string", "enum": ["in_stock", "low_stock", "out_of_stock", "made_to_order"] },
+        "preparationTime": { "type": "string", "maxLength": 80 },
+        "minOrderQty": { "type": "number" },
+        "maxOrderQty": { "type": "number" },
+        "allowCustomisation": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "description", "category", "mainImage", "price", "stockQuantity", "stockStatus", "minOrderQty", "allowCustomisation", "featured", "active", "createdAt", "updatedAt"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer e-commerce order.",
+      "type": "object",
+      "properties": {
+        "orderRef": { "type": "string", "maxLength": 40, "pattern": "^MDK-[0-9A-Z\\-]+$" },
+        "customerUid": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "whatsapp": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "fulfilmentType": { "type": "string", "enum": ["delivery", "pickup"] },
+        "deliveryAddress": { "type": "string", "maxLength": 300 },
+        "preferredDate": { "type": "string", "maxLength": 30 },
+        "preferredTime": { "type": "string", "maxLength": 30 },
+        "instructions": { "type": "string", "maxLength": 1000 },
+        "subtotal": { "type": "number" },
+        "discountTotal": { "type": "number" },
+        "deliveryFee": { "type": "number" },
+        "totalAmount": { "type": "number" },
+        "amountPaid": { "type": "number" },
+        "balanceDue": { "type": "number" },
+        "paymentStatus": { "type": "string", "enum": ["Unpaid", "Part Paid", "Paid", "Refunded"] },
+        "status": { "type": "string", "enum": ["Pending", "Confirmed", "Processing", "Ready for Collection", "Out for Delivery", "Completed", "Cancelled"] },
+        "adminNotes": { "type": "string", "maxLength": 1000 },
+        "itemCount": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderRef", "customerName", "phone", "whatsapp", "fulfilmentType", "preferredDate", "preferredTime", "subtotal", "discountTotal", "deliveryFee", "totalAmount", "amountPaid", "balanceDue", "paymentStatus", "status", "itemCount", "createdAt", "updatedAt"]
+    },
+    "OrderItem": {
+      "title": "OrderItem",
+      "description": "Line item belonging to an order.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "orderRef": { "type": "string", "maxLength": 40, "pattern": "^MDK-[0-9A-Z\\-]+$" },
+        "productId": { "type": "string", "maxLength": 128 },
+        "productName": { "type": "string", "maxLength": 140 },
+        "variation": { "type": "string", "maxLength": 100 },
+        "size": { "type": "string", "maxLength": 60 },
+        "quantity": { "type": "number" },
+        "unitPrice": { "type": "number" },
+        "lineTotal": { "type": "number" },
+        "instructions": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "orderRef", "productId", "productName", "quantity", "unitPrice", "lineTotal", "createdAt"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "Event decoration or catering booking enquiry.",
+      "type": "object",
+      "properties": {
+        "bookingRef": { "type": "string", "maxLength": 40, "pattern": "^BKG-[0-9A-Z\\-]+$" },
+        "customerUid": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "eventCategory": { "type": "string", "maxLength": 80 },
+        "eventDate": { "type": "string", "maxLength": 20, "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "eventLocation": { "type": "string", "maxLength": 200 },
+        "venue": { "type": "string", "maxLength": 200 },
+        "guestCount": { "type": "number" },
+        "decorationStyle": { "type": "string", "maxLength": 120 },
+        "preferredColours": { "type": "string", "maxLength": 120 },
+        "budgetRange": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "referenceImages": { "type": "array" },
+        "status": { "type": "string", "enum": ["Pending", "Info Requested", "Quoted", "Confirmed", "Completed", "Rejected", "Cancelled"] },
+        "quotedTotal": { "type": "number" },
+        "depositPaid": { "type": "number" },
+        "balanceDue": { "type": "number" },
+        "adminNotes": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["bookingRef", "customerName", "phone", "eventCategory", "eventDate", "eventLocation", "guestCount", "description", "status", "depositPaid", "balanceDue", "createdAt", "updatedAt"]
+    },
+    "BookedDate": {
+      "title": "BookedDate",
+      "description": "Public privacy-safe lock of confirmed event dates to prevent double-booking.",
+      "type": "object",
+      "properties": {
+        "eventDate": { "type": "string", "maxLength": 20, "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "bookingId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "eventCategory": { "type": "string", "maxLength": 80 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["eventDate", "bookingId", "eventCategory", "updatedAt"]
+    },
+    "Quotation": {
+      "title": "Quotation",
+      "description": "Formal itemized quotation generated by admin.",
+      "type": "object",
+      "properties": {
+        "quoteRef": { "type": "string", "maxLength": 40, "pattern": "^QTE-[0-9A-Z\\-]+$" },
+        "bookingId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "eventTitle": { "type": "string", "maxLength": 160 },
+        "eventDate": { "type": "string", "maxLength": 20 },
+        "items": { "type": "array" },
+        "labourCharge": { "type": "number" },
+        "transportCharge": { "type": "number" },
+        "additionalCosts": { "type": "number" },
+        "discount": { "type": "number" },
+        "grandTotal": { "type": "number" },
+        "validityDate": { "type": "string", "maxLength": 20 },
+        "terms": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["Draft", "Sent", "Accepted", "Expired", "Declined"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["quoteRef", "customerName", "phone", "eventTitle", "items", "labourCharge", "transportCharge", "additionalCosts", "discount", "grandTotal", "validityDate", "status", "createdAt", "updatedAt"]
+    },
+    "Payment": {
+      "title": "Payment",
+      "description": "Recorded payment transaction verified by administrator.",
+      "type": "object",
+      "properties": {
+        "receiptRef": { "type": "string", "maxLength": 40, "pattern": "^RCT-[0-9A-Z\\-]+$" },
+        "targetType": { "type": "string", "enum": ["order", "booking"] },
+        "targetId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetRef": { "type": "string", "maxLength": 40 },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "amount": { "type": "number" },
+        "method": { "type": "string", "enum": ["Cash", "Bank Transfer", "POS", "Other"] },
+        "paymentKind": { "type": "string", "enum": ["Deposit", "Part Payment", "Balance", "Full Payment"] },
+        "verifiedByAdmin": { "type": "boolean" },
+        "referenceNote": { "type": "string", "maxLength": 300 },
+        "recordedByUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["receiptRef", "targetType", "targetId", "targetRef", "customerName", "amount", "method", "paymentKind", "verifiedByAdmin", "recordedByUid", "createdAt"]
+    },
+    "Service": {
+      "title": "Service",
+      "description": "Configurable business service offering.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "maxLength": 80, "pattern": "^[a-z0-9\\-]+$" },
+        "categoryGroup": { "type": "string", "enum": ["event_decoration", "cake_baking", "small_chops", "bridal_fans", "custard", "education", "ministry"] },
+        "title": { "type": "string", "maxLength": 140 },
+        "summary": { "type": "string", "maxLength": 600 },
+        "description": { "type": "string", "maxLength": 2500 },
+        "image": { "type": "string", "maxLength": 500 },
+        "packages": { "type": "array" },
+        "customisationOptions": { "type": "array" },
+        "active": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "categoryGroup", "title", "summary", "description", "active", "featured", "sortOrder", "updatedAt"]
+    },
+    "GalleryItem": {
+      "title": "GalleryItem",
+      "description": "Portfolio image and metadata.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 140 },
+        "caption": { "type": "string", "maxLength": 500 },
+        "category": { "type": "string", "maxLength": 80 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "sourceType": { "type": "string", "enum": ["real_project", "editorial_concept", "uploaded_asset"] },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "caption", "category", "imageUrl", "sourceType", "featured", "sortOrder", "createdAt"]
+    },
+    "MediaAsset": {
+      "title": "MediaAsset",
+      "description": "Admin-uploaded compressed WebP/JPEG image asset stored within Spark limits.",
+      "type": "object",
+      "properties": {
+        "fileName": { "type": "string", "maxLength": 120 },
+        "mimeType": { "type": "string", "enum": ["image/jpeg", "image/png", "image/webp"] },
+        "dataUrl": { "type": "string", "maxLength": 450000 },
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "uploadedByUid": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fileName", "mimeType", "dataUrl", "uploadedByUid", "createdAt"]
+    },
+    "Testimonial": {
+      "title": "Testimonial",
+      "description": "Customer review requiring admin approval before public display.",
+      "type": "object",
+      "properties": {
+        "customerName": { "type": "string", "maxLength": 100 },
+        "serviceType": { "type": "string", "maxLength": 80 },
+        "rating": { "type": "number" },
+        "review": { "type": "string", "maxLength": 1200 },
+        "photoUrl": { "type": "string", "maxLength": 500 },
+        "approved": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["customerName", "rating", "review", "approved", "status", "createdAt", "updatedAt"]
+    },
+    "Enquiry": {
+      "title": "Enquiry",
+      "description": "Customer contact enquiry or AI assistant escalation.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "subject": { "type": "string", "maxLength": 140 },
+        "message": { "type": "string", "maxLength": 2000 },
+        "source": { "type": "string", "enum": ["contact_form", "ai_assistant", "service_page", "ministry", "education"] },
+        "status": { "type": "string", "enum": ["New", "In Progress", "Resolved"] },
+        "adminReplyNote": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "phone", "subject", "message", "source", "status", "createdAt", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Admin dashboard notification record.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 140 },
+        "message": { "type": "string", "maxLength": 500 },
+        "kind": { "type": "string", "enum": ["order", "booking", "enquiry", "low_stock", "testimonial", "system"] },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "message", "kind", "read", "createdAt"]
+    },
+    "FAQ": {
+      "title": "FAQ",
+      "description": "Frequently asked question used on FAQ page and by AI assistant.",
+      "type": "object",
+      "properties": {
+        "question": { "type": "string", "maxLength": 300 },
+        "answer": { "type": "string", "maxLength": 2000 },
+        "category": { "type": "string", "maxLength": 80 },
+        "keywords": { "type": "array" },
+        "active": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["question", "answer", "category", "active", "sortOrder", "updatedAt"]
+    },
+    "AssistantKnowledge": {
+      "title": "AssistantKnowledge",
+      "description": "Editable AI assistant knowledge base entry or unanswered question log.",
+      "type": "object",
+      "properties": {
+        "entryType": { "type": "string", "enum": ["greeting", "intent_rule", "service_guide", "policy_summary", "unanswered_question"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "keywords": { "type": "array" },
+        "response": { "type": "string", "maxLength": 2500 },
+        "targetRoute": { "type": "string", "maxLength": 120 },
+        "resolved": { "type": "boolean" },
+        "active": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["entryType", "title", "response", "active", "updatedAt"]
+    },
+    "WebsiteSettings": {
+      "title": "WebsiteSettings",
+      "description": "Global site content, branding, contact, SEO, and store configuration.",
+      "type": "object",
+      "properties": {
+        "businessName": { "type": "string", "maxLength": 120 },
+        "slogan": { "type": "string", "maxLength": 240 },
+        "heroHeadline": { "type": "string", "maxLength": 240 },
+        "heroDescription": { "type": "string", "maxLength": 800 },
+        "heroImage": { "type": "string", "maxLength": 500 },
+        "announcementText": { "type": "string", "maxLength": 300 },
+        "announcementActive": { "type": "boolean" },
+        "phone": { "type": "string", "maxLength": 30 },
+        "whatsapp": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 300 },
+        "openingHours": { "type": "string", "maxLength": 200 },
+        "deliveryFee": { "type": "number" },
+        "paymentInstructions": { "type": "string", "maxLength": 1200 },
+        "aboutIntro": { "type": "string", "maxLength": 1500 },
+        "aboutBackground": { "type": "string", "maxLength": 2000 },
+        "mission": { "type": "string", "maxLength": 600 },
+        "vision": { "type": "string", "maxLength": 600 },
+        "coreValues": { "type": "array" },
+        "socialInstagram": { "type": "string", "maxLength": 200 },
+        "socialFacebook": { "type": "string", "maxLength": 200 },
+        "socialTikTok": { "type": "string", "maxLength": 200 },
+        "socialYouTube": { "type": "string", "maxLength": 200 },
+        "seoTitle": { "type": "string", "maxLength": 120 },
+        "seoDescription": { "type": "string", "maxLength": 300 },
+        "seoKeywords": { "type": "string", "maxLength": 400 },
+        "activeLogoVariant": { "type": "string", "maxLength": 60 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["businessName", "slogan", "heroHeadline", "heroDescription", "phone", "whatsapp", "deliveryFee", "updatedAt"]
+    },
+    "BusinessPolicy": {
+      "title": "BusinessPolicy",
+      "description": "Editable legal and operational business policy document.",
+      "type": "object",
+      "properties": {
+        "policyKey": { "type": "string", "enum": ["privacy", "terms", "booking", "cancellation", "delivery", "refund"] },
+        "title": { "type": "string", "maxLength": 140 },
+        "content": { "type": "string", "maxLength": 8000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["policyKey", "title", "content", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Append-only audit trail for administrator actions.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actorEmail": { "type": "string", "maxLength": 160 },
+        "action": { "type": "string", "maxLength": 120 },
+        "targetCollection": { "type": "string", "maxLength": 80 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "actorEmail", "action", "targetCollection", "targetId", "summary", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/administrators/{adminUid}": {
+      "schema": { "$ref": "#/entities/Administrator" },
+      "description": "Role-based access records for authorized administrators."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Customer public user profiles."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "PII-isolated private contact details for signed-in users."
+    },
+    "/customers/{customerId}": {
+      "schema": { "$ref": "#/entities/Customer" },
+      "description": "Administrator-managed customer directory."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Product and service categories."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Online store product catalogue."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer store orders."
+    },
+    "/orderItems/{itemId}": {
+      "schema": { "$ref": "#/entities/OrderItem" },
+      "description": "Order line items linked to orders."
+    },
+    "/bookings/{bookingId}": {
+      "schema": { "$ref": "#/entities/Booking" },
+      "description": "Event decoration and catering bookings."
+    },
+    "/bookedDates/{dateKey}": {
+      "schema": { "$ref": "#/entities/BookedDate" },
+      "description": "Public privacy-safe confirmed event dates preventing double-booking."
+    },
+    "/quotations/{quotationId}": {
+      "schema": { "$ref": "#/entities/Quotation" },
+      "description": "Formal event and bulk-order quotations."
+    },
+    "/payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/Payment" },
+      "description": "Verified payment records and receipts."
+    },
+    "/services/{serviceId}": {
+      "schema": { "$ref": "#/entities/Service" },
+      "description": "Configurable business service lines including Education and Ministry."
+    },
+    "/gallery/{galleryId}": {
+      "schema": { "$ref": "#/entities/GalleryItem" },
+      "description": "Portfolio gallery items."
+    },
+    "/mediaAssets/{assetId}": {
+      "schema": { "$ref": "#/entities/MediaAsset" },
+      "description": "Optimized admin-uploaded image assets."
+    },
+    "/testimonials/{testimonialId}": {
+      "schema": { "$ref": "#/entities/Testimonial" },
+      "description": "Customer reviews moderated by administrators."
+    },
+    "/enquiries/{enquiryId}": {
+      "schema": { "$ref": "#/entities/Enquiry" },
+      "description": "Contact enquiries and AI escalations."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "Administrative alerts."
+    },
+    "/FAQs/{faqId}": {
+      "schema": { "$ref": "#/entities/FAQ" },
+      "description": "Business FAQs."
+    },
+    "/assistantKnowledge/{knowledgeId}": {
+      "schema": { "$ref": "#/entities/AssistantKnowledge" },
+      "description": "AI assistant rules and unanswered customer questions."
+    },
+    "/websiteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/WebsiteSettings" },
+      "description": "Global website content, branding, SEO, and business settings."
+    },
+    "/businessPolicies/{policyId}": {
+      "schema": { "$ref": "#/entities/BusinessPolicy" },
+      "description": "Editable legal and operational policies."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Append-only administrator action audit logs."
+    }
+  }
+}

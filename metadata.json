@@ -1,0 +1,6 @@
+{
+  "name": "MISS DAILY KAY",
+  "description": "Official e-commerce store, event decoration booking, quotation, AI customer assistant, and business administration suite for MISS DAILY KAY in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

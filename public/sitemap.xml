@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/services</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/services/event-decoration</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/services/cake-baking</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/services/small-chops</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/services/bridal-hand-fans</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/services/custard</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/shop</loc><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>/booking</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/request-quote</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>/gallery</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>/testimonials</loc><changefreq>weekly</changefreq><priority>0.75</priority></url>
+  <url><loc>/education</loc><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>/ministry</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/assistant</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/faq</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/brand-identity</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
