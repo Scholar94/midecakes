@@ -438,6 +438,26 @@ export function isSafeHttpOrLocalUrl(url: string): boolean {
   }
 }
 
+export function resolveAssetUrl(url: string): string {
+  const trimmed = (url || '').trim();
+  if (!trimmed) return '';
+  if (
+    trimmed.startsWith('http://') ||
+    trimmed.startsWith('https://') ||
+    trimmed.startsWith('data:') ||
+    trimmed.startsWith('blob:') ||
+    trimmed.startsWith('mdk-media:')
+  ) {
+    return trimmed;
+  }
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  if (normalizedBase !== '/' && trimmed.startsWith(normalizedBase)) {
+    return trimmed;
+  }
+  return `${normalizedBase}${trimmed.replace(/^\/+/, '')}`;
+}
+
 export function formatNaira(amount: number): string {
   if (!Number.isFinite(amount)) return '₦0';
   return `₦${amount.toLocaleString('en-NG', { maximumFractionDigits: 0 })}`;

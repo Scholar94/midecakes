@@ -630,7 +630,7 @@ export const FaqPage: React.FC = () => {
 };
 
 export const PolicyPage: React.FC<{ policyRoute: string }> = ({ policyRoute }) => {
-  const { policies, navigate } = useApp();
+  const { policies, navigate, currentPath } = useApp();
 
   const keysToShow =
     policyRoute === 'delivery-cancellation'
@@ -654,7 +654,7 @@ export const PolicyPage: React.FC<{ policyRoute: string }> = ({ policyRoute }) =
               type="button"
               onClick={() => navigate(tab.path)}
               className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
-                window.location.pathname === tab.path
+                currentPath === tab.path
                   ? 'bg-[#581D32] text-[#FFF9F0]'
                   : 'bg-[#F4EBDD] text-[#292323]'
               }`}

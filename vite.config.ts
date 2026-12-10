@@ -64,6 +64,7 @@ export default defineConfig(() => {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,jpeg,webp}'],
           navigateFallback: `${appBase}index.html`,
+          navigateFallbackDenylist: [/^\/api\//, /\.mp3$/],
         },
       }),
       // Copies src/assets into dist/ so existing unbundled asset URLs continue to work.
@@ -79,6 +80,13 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, { recursive: true, force: true });
+          }
+          for (const extraFile of ['404.html', '.nojekyll']) {
+            const srcFile = path.resolve(import.meta.dirname, extraFile);
+            const destFile = path.resolve(distDir, extraFile);
+            if (fs.existsSync(distDir) && fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, destFile);
+            }
           }
         },
       },

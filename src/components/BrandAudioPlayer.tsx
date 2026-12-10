@@ -10,8 +10,9 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { resolveAssetUrl } from '../types';
 
-const BRAND_ANTHEM_SRC = '/assets/aistudio/Miss_Daily_Kay_223ca8f0.mp3';
+const BRAND_ANTHEM_SRC = resolveAssetUrl('/assets/aistudio/Miss_Daily_Kay_223ca8f0.mp3');
 
 type PlaybackStatus = 'idle' | 'awaiting_gesture' | 'playing' | 'paused' | 'stopped';
 

@@ -39,7 +39,7 @@ export class ErrorBoundary extends React.Component<
               type="button"
               onClick={() => {
                 this.setState({ hasError: false, message: '' });
-                window.location.href = '/';
+                window.location.href = import.meta.env.BASE_URL || '/';
               }}
               className="px-5 py-2.5 bg-[#581D32] text-[#FFF9F0] rounded-lg text-sm font-medium hover:bg-[#431425] transition-colors"
             >

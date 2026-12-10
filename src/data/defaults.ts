@@ -1,12 +1,13 @@
-import type {
-  AssistantKnowledgeRecord,
-  BusinessPolicy,
-  CategoryRecord,
-  FAQRecord,
-  GalleryItem,
-  Product,
-  ServiceRecord,
-  WebsiteSettings,
+import {
+  resolveAssetUrl,
+  type AssistantKnowledgeRecord,
+  type BusinessPolicy,
+  type CategoryRecord,
+  type FAQRecord,
+  type GalleryItem,
+  type Product,
+  type ServiceRecord,
+  type WebsiteSettings,
 } from '../types';
 
 export const BRAND_COLORS = {
@@ -19,12 +20,12 @@ export const BRAND_COLORS = {
 } as const;
 
 export const GENERATED_IMAGES = {
-  hero: '/src/assets/images/hero_miss_daily_kay_1796895614752.jpg',
-  cake: '/src/assets/images/product_celebration_cake_1796895614293.jpg',
-  smallChops: '/src/assets/images/product_small_chops_1796895614172.jpg',
-  bridalFan: '/src/assets/images/product_bridal_fan_1796895615317.jpg',
-  custard: '/src/assets/images/product_custard_jar_1796895614190.jpg',
-  weddingDecor: '/src/assets/images/gallery_wedding_decor_1796895615911.jpg',
+  hero: resolveAssetUrl('/src/assets/images/hero_miss_daily_kay_1796895614752.jpg'),
+  cake: resolveAssetUrl('/src/assets/images/product_celebration_cake_1796895614293.jpg'),
+  smallChops: resolveAssetUrl('/src/assets/images/product_small_chops_1796895614172.jpg'),
+  bridalFan: resolveAssetUrl('/src/assets/images/product_bridal_fan_1796895615317.jpg'),
+  custard: resolveAssetUrl('/src/assets/images/product_custard_jar_1796895614190.jpg'),
+  weddingDecor: resolveAssetUrl('/src/assets/images/gallery_wedding_decor_1796895615911.jpg'),
 } as const;
 
 export const DEFAULT_SETTINGS: WebsiteSettings = {

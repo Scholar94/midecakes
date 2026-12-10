@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Sparkles } from 'lucide-react';
 import { resolveMediaUrl } from '../firebase';
+import { resolveAssetUrl } from '../types';
 
 interface SmartImageProps {
   src?: string;
@@ -15,7 +16,9 @@ export const SmartImage: React.FC<SmartImageProps> = ({
   className = '',
   fallbackLabel = 'MISS DAILY KAY',
 }) => {
-  const [resolved, setResolved] = useState<string>(src && !src.startsWith('mdk-media:') ? src : '');
+  const [resolved, setResolved] = useState<string>(
+    src && !src.startsWith('mdk-media:') ? resolveAssetUrl(src) : ''
+  );
   const [errored, setErrored] = useState(false);
 
   useEffect(() => {
@@ -27,10 +30,10 @@ export const SmartImage: React.FC<SmartImageProps> = ({
     }
     if (src.startsWith('mdk-media:')) {
       resolveMediaUrl(src).then((url) => {
-        if (active) setResolved(url);
+        if (active) setResolved(resolveAssetUrl(url));
       });
     } else {
-      setResolved(src);
+      setResolved(resolveAssetUrl(src));
     }
     return () => {
       active = false;
