@@ -64,7 +64,6 @@ export default defineConfig(() => {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,jpeg,webp}'],
           navigateFallback: `${appBase}index.html`,
-          navigateFallbackDenylist: [/^\\/midecakes\\/api\\//],
         },
       }),
       // Copies src/assets into dist/ so existing unbundled asset URLs continue to work.
