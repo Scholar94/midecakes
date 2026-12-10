@@ -361,7 +361,7 @@ export const AdminUsersView: React.FC = () => {
       <div>
         <h1 className="font-serif text-2xl font-bold text-[#581D32]">Users & Role-Based Access Control</h1>
         <p className="text-xs text-[#292323]/75">
-          Only verified Google accounts listed here (plus primary owner awopejumichaelo@gmail.com) can access the Admin Panel.
+          Only verified Google accounts listed here (plus primary admins awopejumichaelo@gmail.com and akingbadeabosede@gmail.com) can access the Admin Panel.
         </p>
       </div>
 
@@ -395,9 +395,9 @@ export const AdminUsersView: React.FC = () => {
           <div>
             <p className="font-semibold text-[#581D32] flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4" />
-              awopejumichaelo@gmail.com (Primary Bootstrap Owner)
+              awopejumichaelo@gmail.com · akingbadeabosede@gmail.com (Primary Admins)
             </p>
-            <p className="text-[#292323]/70">Role: super_admin · Active: Yes · Current UID: {user?.uid}</p>
+            <p className="text-[#292323]/70">Role: super_admin · Active: Yes · Current User: {user?.email} ({user?.uid})</p>
           </div>
         </div>
         {administrators.map((a) => (
@@ -688,7 +688,7 @@ export const AdminDocumentationView: React.FC = () => {
       <div className="grid md:grid-cols-2 gap-4 text-xs">
         {[
           { title: '1. Deployment Guide', body: 'Run npm run build and deploy via Firebase Hosting or Node/Vite hosting. Ensure firebase-applet-config.json and firestore.rules remain synced.' },
-          { title: '2. Administrator Setup Guide', body: 'Sign in with awopejumichaelo@gmail.com at /admin. Publish Starter Catalogue, set real NGN prices, and optionally add staff UIDs under Users & Roles.' },
+          { title: '2. Administrator Setup Guide', body: 'Sign in with awopejumichaelo@gmail.com or akingbadeabosede@gmail.com at /admin. Publish Starter Catalogue, set real NGN prices, and optionally add staff UIDs under Users & Roles.' },
           { title: '3. Customer Usage Guide', body: 'Customers browse /shop, configure cake/fan/chops options, submit Guest Checkout orders, download PDF summaries, or book event dates at /booking.' },
           { title: '4. Database Configuration Guide', body: '23 Firestore collections enforce strict key/type/timestamp rules. Uploaded images optimize on-device (WebP/JPEG <= 320KB) into mediaAssets to remain 100% Spark free-tier.' },
           { title: '5. AI Assistant Management Guide', body: 'Runs offline-safe on local NLP + live Firestore products/services/FAQs/bookedDates. Edit rules under Admin → AI Knowledge Base.' },

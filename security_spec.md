@@ -2,7 +2,7 @@
 
 ## 1. Data Invariants
 1. **Default-Deny Safety Net**: Every unlisted path under `/databases/{database}/documents` is strictly denied (`allow read, write: if false`).
-2. **Verified Admin RBAC**: Admin access requires either the verified bootstrapped owner email (`awopejumichaelo@gmail.com` with `request.auth.token.email_verified == true`) OR an active document in `/administrators/{request.auth.uid}` (`active == true`). No client-supplied role claim is ever trusted.
+2. **Verified Admin RBAC**: Admin access requires either a verified bootstrapped admin email (`awopejumichaelo@gmail.com` or `akingbadeabosede@gmail.com` with `request.auth.token.email_verified == true`) OR an active document in `/administrators/{request.auth.uid}` (`active == true`). No client-supplied role claim is ever trusted.
 3. **Self-Role Escalation Prevention**: Only an existing verified Admin can create or modify `/administrators/{adminUid}`. Regular users cannot write to `administrators`.
 4. **PII Isolation**:
    - Customer PII (`email`, `phone`, `whatsapp`, `address`) in `/users/{userId}/private/{docId}` is readable/writable ONLY by the verified account owner (`request.auth.uid == userId && email_verified`) or an Admin.

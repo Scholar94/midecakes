@@ -5,7 +5,7 @@
 **Currency:** Nigerian Naira (NGN / `₦`)  
 **Firebase Project:** `sass-fdea0`  
 **Firestore Database ID:** `ai-studio-e260895d-1aab-448b-929b-43865e28de78`  
-**Primary Owner Bootstrap Email:** `awopejumichaelo@gmail.com`  
+**Primary Admin Bootstrap Emails:** `awopejumichaelo@gmail.com`, `akingbadeabosede@gmail.com`  
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## 2. Administrator Setup Guide
 1. Navigate to `/admin` (or click **Admin** in the website footer).
-2. Click **Sign in with Google** and sign in with the verified primary owner account `awopejumichaelo@gmail.com`.
+2. Click **Sign in with Google** and sign in with a verified primary admin account (`awopejumichaelo@gmail.com` or `akingbadeabosede@gmail.com`).
 3. **Initial Store Setup:**
    - Open **Admin → Products**, click **Publish Starter Catalogue to Firestore**, then edit each item to enter real Naira (`₦`) prices, upload authentic business photos, and verify stock levels.
    - Open **Admin → Services**, click **Publish Default Services to Firestore** if empty. Leave **Educational Services** `Inactive` until ready to launch private lessons/tutorials.
@@ -65,7 +65,7 @@
 
 ## 7. Security Guide
 - **Default-Deny Firestore Rules:** All collections default to `allow read, write: if false;` unless explicitly matched.
-- **Authentication & RBAC:** Only Google-verified emails matching `awopejumichaelo@gmail.com` or active entries in `/administrators/{uid}` satisfy `isAdmin()`.
+- **Authentication & RBAC:** Only Google-verified emails matching `awopejumichaelo@gmail.com`, `akingbadeabosede@gmail.com`, or active entries in `/administrators/{uid}` satisfy `isAdmin()`.
 - **Guest Privacy Protection:** `orders`, `bookings`, `customers`, `quotations`, `payments`, `enquiries`, and `auditLogs` are never publicly listable; unauthenticated visitors may only submit validated `Pending`/`Unpaid`/`New` records.
 - **Manual Payment Verification:** Transfer screenshots or customer transfer claims never auto-mark orders/bookings as Paid. Administrators manually verify funds and record receipts in **Admin → Payments**.
 - **Rule Linting:** Verified clean via `@firebase/eslint-plugin-security-rules`.

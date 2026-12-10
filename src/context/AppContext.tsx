@@ -47,7 +47,10 @@ import type {
   WebsiteSettings,
 } from '../types';
 
-const OWNER_BOOTSTRAP_EMAIL = 'awopejumichaelo@gmail.com';
+const OWNER_BOOTSTRAP_EMAILS = [
+  'awopejumichaelo@gmail.com',
+  'akingbadeabosede@gmail.com',
+];
 
 interface ToastMessage {
   id: number;
@@ -199,7 +202,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     const unsub = onAuthStateChanged(auth, async (firebaseUser) => {
       setUser(firebaseUser);
       if (firebaseUser && firebaseUser.emailVerified) {
-        if (firebaseUser.email === OWNER_BOOTSTRAP_EMAIL) {
+        if (OWNER_BOOTSTRAP_EMAILS.includes((firebaseUser.email || '').toLowerCase())) {
           setIsAdmin(true);
           setAdminRole('super_admin');
         } else {
